@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Profile</title>
+</head>
+<body>
+    <header>
+        <h1 id="top">Suyog Pokharel</h1>
+        <p>Student | Thames International College</p>
+    </header>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img
+                src="images/pricing-card.png"
+                alt="View pricing plans"
+                width="150"
+                height="150">
+            <p>
+                Hello! My name is <strong>Suyog Pokharel</strong>.
+                I am a student at <strong>Thames International College</strong>.
+            </p>
+            <p>
+                I enjoy learning new things, exploring technology
+                and taking part in practical projects.
+            </p>
+            <p>
+                <em>"Learning never stops."</em>
+            </p>
+        </section>
+        <section id="education">
+            <h2>My Education</h2>
+            <table border="5">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Secondary</td>
+                        <td>My School</td>
+                        <td>2020</td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>Higher Secondary</td>
+                        <td>My College</td>
+                        <td>2022</td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>Bachelor's</td>
+                        <td>My University</td>
+                        <td>2026</td>
+                        <td>Studying</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="interests">
+            <h2>My Interests and Goals</h2>
+            <article>
+                <h3>My Hobbies</h3>
+                <ul>
+                    <li>Reading books</li>
+                    <li>Learning computer skills</li>
+                    <li>Playing sports</li>
+                    <li>Listening to music</li>
+                </ul>
+            </article>
+            <article>
+                <h3>My Learning Goals</h3>
+                <ol>
+                    <li>Improve my academic knowledge.</li>
+                    <li>Learn HTML and programming.</li>
+                    <li>Complete practical projects.</li>
+                    <li>Build a successful career.</li>
+                </ol>
+            </article>
+            <p>
+                Learn more about web development:
+                <a href="https://developer.mozilla.org/en-US/docs/Learn">
+                    Visit MDN Web Development
+                </a>
+            </p>
+            <p>
+                <a href="#top">Back to Top</a>
+            </p>
+        </section>
+        <section id="media">
+            <h2>HTML5 Video</h2>
+
+            <p>Here is an example of an HTML5 video:</p>
+
+            <video width="400" controls>
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Full Name:</label><br>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+                    <br><br>
+                    <label for="email">Email Address:</label><br>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                    <br><br>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input
+                        type="date"
+                        id="dob"
+                        name="dob">
+                    <br><br>
+                    <label for="topic">Message Topic:</label><br>
+                    <select id="topic" name="topic">
+                        <option>General Enquiry</option>
+                        <option>Education</option>
+                        <option>Collaboration</option>
+                    </select>
+                    <br><br>
+                    <label for="message">Your Message:</label><br>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        cols="40"
+                        placeholder="Write your message..."
+                        required></textarea>
+                    <br><br>
+                    <p>Preferred Contact Method:</p>
+                    <input type="radio" name="contact" value="email">
+                    Email
+                    <input type="radio" name="contact" value="phone">
+                    Phone
+                    <br><br>
+                    <input type="checkbox" required>
+                    I agree to be contacted.
+                    <br><br>
+                    <button type="submit">Submit</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>
+            Email:
+            <a href="mailto:suyog.pokharel@example.com">
+                suyog.pokharel@example.com
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
